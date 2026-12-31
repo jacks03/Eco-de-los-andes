@@ -1,6 +1,7 @@
 package com.ecos;
 
 import com.ecos.block.ModBlocks;
+import com.ecos.equipment.ModSilverArmor;
 import com.ecos.equipment.ModSilverTools;
 import com.ecos.item.ModItems;
 import net.fabricmc.api.ModInitializer;
@@ -18,6 +19,7 @@ public class ECOSDeLosAndes implements ModInitializer {
 		ModItems.initialize();
 		ModBlocks.initialize();
 		ModSilverTools.initialize();
+		ModSilverArmor.initialize();
 
 		LOGGER.info("ECOS de los Andes se ha iniciado correctamente.");
 	}

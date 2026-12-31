@@ -16,6 +16,14 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 
 public class ModBlocks {
 
+    public static final Block BLOQUE_PLATA = register(
+            "bloque_plata",
+            Block::new,
+            BlockBehaviour.Properties.of()
+                    .strength(5.0F, 6.0F)
+                    .requiresCorrectToolForDrops()
+    );
+
     public static final Block PLATA_ORE = register(
             "plata_ore",
             Block::new,
@@ -75,6 +83,7 @@ public class ModBlocks {
 
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.BUILDING_BLOCKS)
                 .register(entries -> {
+                    entries.accept(BLOQUE_PLATA.asItem());
                     entries.accept(PLATA_ORE.asItem());
                     entries.accept(DEEPSLATE_PLATA_ORE.asItem());
                 });

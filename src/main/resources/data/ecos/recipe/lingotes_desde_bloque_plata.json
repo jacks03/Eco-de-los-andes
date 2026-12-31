@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "ecos:bloque_plata"
+  ],
+  "result": {
+    "id": "ecos:lingote_plata",
+    "count": 9
+  }
+}

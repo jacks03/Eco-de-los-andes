@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "PPP",
+    "PPP",
+    "PPP"
+  ],
+  "key": {
+    "P": "ecos:lingote_plata"
+  },
+  "result": {
+    "id": "ecos:bloque_plata",
+    "count": 1
+  }
+}

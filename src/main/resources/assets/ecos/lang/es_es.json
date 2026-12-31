@@ -8,5 +8,10 @@
   "item.ecos.pico_plata": "Pico de plata",
   "item.ecos.hacha_plata": "Hacha de plata",
   "item.ecos.pala_plata": "Pala de plata",
-  "item.ecos.azada_plata": "Azada de plata"
+  "item.ecos.azada_plata": "Azada de plata",
+  "block.ecos.bloque_plata": "Bloque de plata",
+  "item.ecos.casco_plata": "Casco de plata",
+  "item.ecos.pechera_plata": "Pechera de plata",
+  "item.ecos.pantalones_plata": "Pantalones de plata",
+  "item.ecos.botas_plata": "Botas de plata"
 }
