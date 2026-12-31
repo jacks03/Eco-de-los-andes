@@ -1,5 +1,7 @@
 package com.ecos;
 
+import com.ecos.block.ModBlocks;
+import com.ecos.equipment.ModSilverTools;
 import com.ecos.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 import net.minecraft.resources.Identifier;
@@ -14,6 +16,8 @@ public class ECOSDeLosAndes implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		ModItems.initialize();
+		ModBlocks.initialize();
+		ModSilverTools.initialize();
 
 		LOGGER.info("ECOS de los Andes se ha iniciado correctamente.");
 	}

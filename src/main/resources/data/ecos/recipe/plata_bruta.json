@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "FF",
+    "FF"
+  ],
+  "key": {
+    "F": "ecos:fragmento_plata"
+  },
+  "result": {
+    "id": "ecos:plata_bruta",
+    "count": 1
+  }
+}

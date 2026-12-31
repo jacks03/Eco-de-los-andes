@@ -1,3 +1,12 @@
 {
-  "item.ecos.fragmento_plata": "Pepita de plata"
+  "item.ecos.fragmento_plata": "Pepita de plata",
+  "block.ecos.plata_ore": "Mena de plata",
+  "block.ecos.deepslate_plata_ore": "Mena de plata de pizzara profunda",
+  "item.ecos.plata_bruta": "Plata en bruto",
+  "item.ecos.lingote_plata": "Lingote de plata",
+  "item.ecos.espada_plata": "Espada de plata",
+  "item.ecos.pico_plata": "Pico de plata",
+  "item.ecos.hacha_plata": "Hacha de plata",
+  "item.ecos.pala_plata": "Pala de plata",
+  "item.ecos.azada_plata": "Azada de plata"
 }

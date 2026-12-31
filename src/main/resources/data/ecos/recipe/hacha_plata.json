@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "PP ",
+    "PB ",
+    " B "
+  ],
+  "key": {
+    "P": "ecos:lingote_plata",
+    "B": "minecraft:stick"
+  },
+  "result": {
+    "id": "ecos:hacha_plata",
+    "count": 1
+  }
+}

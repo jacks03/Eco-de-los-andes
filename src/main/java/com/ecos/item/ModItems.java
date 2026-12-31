@@ -1,42 +1,55 @@
 package com.ecos.item;
 
+import com.ecos.ECOSDeLosAndes;
+
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
+
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.item.ItemStack;
 
 public class ModItems {
 
     public static final Item FRAGMENTO_PLATA = register(
-            ModItemIds.create("fragmento_plata"),
-            Item::new,
-            new Item.Properties()
+            "fragmento_plata"
     );
 
-    private static Item register(
-            net.minecraft.resources.ResourceKey<Item> itemKey,
-            java.util.function.Function<Item.Properties, Item> factory,
-            Item.Properties properties
-    ) {
-        Item item = factory.apply(properties.setId(itemKey));
+    public static final Item PLATA_BRUTA = register(
+            "plata_bruta"
+    );
 
-        Registry.register(
+    public static final Item LINGOTE_PLATA = register(
+            "lingote_plata"
+    );
+
+    private static Item register(String name) {
+
+        ResourceKey<Item> itemKey = ResourceKey.create(
+                Registries.ITEM,
+                ECOSDeLosAndes.id(name)
+        );
+
+        Item item = new Item(
+                new Item.Properties().setId(itemKey)
+        );
+
+        return Registry.register(
                 BuiltInRegistries.ITEM,
                 itemKey,
                 item
         );
-
-        return item;
     }
 
     public static void initialize() {
 
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.INGREDIENTS)
-                .register(entries ->
-                        entries.accept(new ItemStack(FRAGMENTO_PLATA))
-                );
-
+                .register(entries -> {
+                    entries.accept(FRAGMENTO_PLATA);
+                    entries.accept(PLATA_BRUTA);
+                    entries.accept(LINGOTE_PLATA);
+                });
     }
 }

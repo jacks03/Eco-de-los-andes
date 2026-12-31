@@ -1,0 +1,6 @@
+{
+  "type": "fabric:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": "ecos:deepslate_plata_ore",
+  "step": "underground_ores"
+}
