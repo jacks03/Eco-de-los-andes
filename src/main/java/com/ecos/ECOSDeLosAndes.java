@@ -8,6 +8,8 @@ import net.fabricmc.api.ModInitializer;
 import net.minecraft.resources.Identifier;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import com.ecos.entity.ModEntities;
+import com.geckolib.GeckoLib;
 
 import com.ecos.equipment.ModSilverShield;
 
@@ -23,6 +25,8 @@ public class ECOSDeLosAndes implements ModInitializer {
 		ModSilverTools.initialize();
 		ModSilverArmor.initialize();
 		ModSilverShield.initialize();
+		ModEntities.initialize();
+
 
 		LOGGER.info("ECOS de los Andes se ha iniciado correctamente.");
 	}
