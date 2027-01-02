@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "P P",
+    "P P"
+  ],
+  "key": {
+    "P": "ecos:lingote_plata"
+  },
+  "result": {
+    "id": "ecos:botas_plata",
+    "count": 1
+  }
+}

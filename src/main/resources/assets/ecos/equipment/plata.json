@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "ecos:plata"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "ecos:plata"
+      }
+    ]
+  }
+}

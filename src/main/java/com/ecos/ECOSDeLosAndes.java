@@ -9,6 +9,8 @@ import net.minecraft.resources.Identifier;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
+import com.ecos.equipment.ModSilverShield;
+
 public class ECOSDeLosAndes implements ModInitializer {
 
 	public static final String MOD_ID = "ecos";
@@ -20,6 +22,7 @@ public class ECOSDeLosAndes implements ModInitializer {
 		ModBlocks.initialize();
 		ModSilverTools.initialize();
 		ModSilverArmor.initialize();
+		ModSilverShield.initialize();
 
 		LOGGER.info("ECOS de los Andes se ha iniciado correctamente.");
 	}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "PSP",
+    " P "
+  ],
+  "key": {
+    "P": "ecos:lingote_plata",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "ecos:escudo_plata",
+    "count": 1
+  }
+}
